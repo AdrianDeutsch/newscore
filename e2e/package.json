@@ -9,8 +9,8 @@
     "screenshots": "playwright test --config playwright.screenshots.config.ts"
   },
   "devDependencies": {
-    "@playwright/test": "^1.56.0",
-    "@types/node": "^24.0.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^24.19.4",
     "@types/pg": "^8.11.10",
     "pg": "^8.13.1",
     "typescript": "^5.6.3",
